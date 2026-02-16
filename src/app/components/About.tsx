@@ -1,6 +1,6 @@
 import { Clock, MapPin, Users } from 'lucide-react';
 import { motion } from 'motion/react';
-import aboutImage from 'figma:asset/99624d401a5bd540bcba4f8b9bc4a91c05e6ab38.png';
+import aboutImage from '../../assets/99624d401a5bd540bcba4f8b9bc4a91c05e6ab38.png';
 
 export function About() {
   return (

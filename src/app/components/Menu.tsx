@@ -1,11 +1,11 @@
 import { motion } from 'motion/react';
 import { useState } from 'react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
-import startersImage from 'figma:asset/4e4514eddf904d31e5e56f8c53cc74831ba7811c.png';
-import mainsImage from 'figma:asset/e43a747efbf0503150638c4f5eaf5efed74d6457.png';
-import sidesImage from 'figma:asset/6aab7c7a963028c79a44506d601e76d29a3abbe1.png';
-import drinksImage from 'figma:asset/8b9903e9bbaf98f97db302a6c6967299f55062b3.png';
-import soupsImage from 'figma:asset/a304215880e80e5d893a40ba7df37b5bceeaf560.png';
+import startersImage from '../../assets/4e4514eddf904d31e5e56f8c53cc74831ba7811c.png';
+import mainsImage from '../../assets/e43a747efbf0503150638c4f5eaf5efed74d6457.png';
+import sidesImage from '../../assets/6aab7c7a963028c79a44506d601e76d29a3abbe1.png';
+import drinksImage from '../../assets/8b9903e9bbaf98f97db302a6c6967299f55062b3.png';
+import soupsImage from '../../assets/a304215880e80e5d893a40ba7df37b5bceeaf560.png';
 
 export function Menu() {
   const [activeCategory, setActiveCategory] = useState('starters');

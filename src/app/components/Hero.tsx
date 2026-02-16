@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import heroImage from 'figma:asset/60aa2ee0fe76848f44f903f30cde62db605f7401.png';
+import heroImage from '../../assets/60aa2ee0fe76848f44f903f30cde62db605f7401.png';
 
 export function Hero() {
   const scrollToSection = (id: string) => {
