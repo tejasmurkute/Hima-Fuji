@@ -1,7 +1,8 @@
-import { Instagram, MessageCircle } from 'lucide-react';
+import { Facebook, Instagram, MessageCircle } from 'lucide-react';
 
 export function Footer() {
   const socialLinks = [
+    { Icon: Facebook, href: 'https://www.facebook.com/profile.php?id=61584827776017', label: 'Facebook' },
     { Icon: Instagram, href: 'https://www.instagram.com/eathimafuji/', label: 'Instagram' },
     { Icon: MessageCircle, href: 'https://wa.me/447769769052?text=Hi%20I%20would%20like%20a%20takeaway', label: 'WhatsApp' },
   ];

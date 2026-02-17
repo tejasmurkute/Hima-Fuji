@@ -74,15 +74,15 @@ export function Contact() {
             className="bg-white p-4 rounded-none shadow-2xl border-t-4 border-amber-600 h-full"
           >
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2347.567891234567!2d-1.0872!3d53.9583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTPCsDU3JzI5LjkiTiAxwrAwNScxMy45Ilc!5e0!3m2!1sen!2suk!4v1234567890123!5m2!1sen!2suk"
-              width="100%"
-              height="600"
-              style={{ border: 0 }}
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Hima-Fuji Restaurant Location"
-            ></iframe>
+            src="https://www.google.com/maps?q=Hima-Fuji,+York&output=embed"
+            width="100%"
+            height="600"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            title="Hima-Fuji Restaurant Location"
+            />
           </motion.div>
         </div>
       </div>
