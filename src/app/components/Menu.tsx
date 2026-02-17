@@ -188,7 +188,7 @@ export function Menu() {
           className="mt-16 flex flex-col sm:flex-row gap-6 justify-center"
         >
           <motion.a
-            href="https://wa.me/447769769052?text=Hi%20I%20would%20like%20a%20takeaway"
+            href="https://wa.me/447769769052?text=Hi%2C%20I%E2%80%99d%20like%20to%20place%20a%20takeaway%20order%20for%20pickup.%20Please%20let%20me%20know%20if%20you%E2%80%99re%20accepting%20orders%20right%20now."
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
