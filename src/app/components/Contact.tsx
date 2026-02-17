@@ -42,7 +42,7 @@ export function Contact() {
               { icon: MapPin, title: 'Location', content: '61 Lawrence St, York YO10 3BU, \nUnited Kingdom' },
               { icon: Clock, title: 'Opening Hours', content: 'Wednesday: 10:00 AM - 10:00 PM\nThursday: 10:00 AM - 10:00 PM\nFriday: 10:00 AM - 10:00 PM\nSaturday: 10:00 AM - 10:00 PM\nSunday: 10:00 AM - 10:00 PM\nMonday: 10:00 AM - 10:00 PM\nTuesday: Closed' },
               { icon: Phone, title: 'Phone', content: '+44 7769 769052' },
-              { icon: Mail, title: 'Email', content: 'info@himafuji.co.uk' },
+              { icon: Mail, title: 'Email', content: 'eathimafuji@gmail.com' },
             ].map((item, index) => (
               <div key={index} className="flex items-start space-x-6 group">
                 <div className="bg-amber-600 text-white p-4 rounded-none group-hover:bg-amber-700 transition-colors duration-300 flex-shrink-0">
