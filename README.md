@@ -1,7 +1,7 @@
 
   # Professional Restaurant Website
 
-  This is a code bundle for Professional Restaurant Website. The original project is available at https://www.figma.com/design/XZBliqaCDIQwuCTgt4gXCP/Professional-Restaurant-Website.
+  This is a code bundle for Professional Restaurant Website. The original project is available at https://hima-fuji.vercel.app/
 
   ## Running the code
 
